@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0413-arithmetic-slices](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0413-arithmetic-slices) |
 | [0506-relative-ranks](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0506-relative-ranks) |
 | [0518-coin-change-ii](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0518-coin-change-ii) |
@@ -65,12 +66,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0137-single-number-ii) |
 | [0231-power-of-two](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0645-set-mismatch) |
 ## Two Pointers
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -99,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -201,4 +205,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0413-arithmetic-slices](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0413-arithmetic-slices) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
