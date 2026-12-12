@@ -1,7 +1,7 @@
 class Solution {
     public int maxProduct(int[] nums) {
         int n = nums.length;
-        int l=1;
+        int l=0;
         int r=0;
         int ans=nums[0];
         
