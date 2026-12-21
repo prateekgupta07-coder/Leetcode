@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0413-arithmetic-slices](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0413-arithmetic-slices) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0456-132-pattern](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0456-132-pattern) |
 | [0506-relative-ranks](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0506-relative-ranks) |
 | [0518-coin-change-ii](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0518-coin-change-ii) |
 | [0575-distribute-candies](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0575-distribute-candies) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0456-132-pattern](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0456-132-pattern) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -228,4 +230,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Stack
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0456-132-pattern) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0456-132-pattern) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/prateekgupta07-coder/Leetcode/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
