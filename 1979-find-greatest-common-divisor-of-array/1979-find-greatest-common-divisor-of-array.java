@@ -17,6 +17,6 @@ class Solution {
             else
                 a -= b;
         }
-        return a;
+        return b;
     }
 }
